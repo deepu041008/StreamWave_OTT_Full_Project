@@ -1,0 +1,1 @@
+</main><footer><a class="brand" href="index.php"><span class="brand-mark">S</span> STREAMWAVE</a><span>© <?= date('Y') ?> StreamWave · Academic project</span><a href="plans.php">Subscription Plans</a></footer><script src="assets/js/app.js"></script></body></html>
